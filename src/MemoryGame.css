@@ -1,0 +1,45 @@
+.memory-section {
+  margin: 2rem auto;
+  text-align: center;
+}
+.memory-board {
+  display: grid;
+  grid-template-columns: repeat(4, 60px);
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+.memory-card {
+  width: 60px;
+  height: 60px;
+  background: #ffe082;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #ffd60055;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.2s, transform 0.2s;
+}
+.memory-card.flipped {
+  background: #ffd600;
+  transform: scale(1.08);
+}
+.memory-moves {
+  font-size: 1.1rem;
+  color: #d2691e;
+  margin-bottom: 0.5rem;
+}
+.memory-reset {
+  font-size: 1rem;
+  padding: 0.4rem 1.2rem;
+  background: #ffd600;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 2px 8px #ffd60055;
+}

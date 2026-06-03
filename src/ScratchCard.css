@@ -1,0 +1,45 @@
+.scratch-section {
+  margin: 2rem auto;
+  text-align: center;
+}
+.scratch-card-container {
+  position: relative;
+  display: inline-block;
+}
+.scratch-canvas {
+  border-radius: 18px;
+  box-shadow: 0 2px 16px #b388ff55;
+  background: #b388ff;
+  cursor: pointer;
+  touch-action: none;
+}
+.scratch-message {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 220px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  color: #7c43bd;
+  font-weight: bold;
+  background: #fffbe7;
+  border-radius: 18px;
+  box-shadow: 0 2px 16px #b388ff33;
+  transition: opacity 0.5s;
+  pointer-events: none;
+}
+.scratch-reset {
+  margin-top: 1rem;
+  font-size: 1rem;
+  padding: 0.4rem 1.2rem;
+  background: #b388ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 2px 8px #b388ff55;
+}

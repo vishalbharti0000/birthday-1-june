@@ -1,0 +1,115 @@
+
+.spin-section.spicy {
+  margin: 2rem auto;
+  text-align: center;
+  position: relative;
+}
+.spicy-title {
+  font-family: 'Baloo 2', 'Comic Sans MS', cursive, sans-serif;
+  font-size: 2rem;
+  color: #ff1744;
+  text-shadow: 0 2px 12px #ff174488;
+  margin-bottom: 1rem;
+}
+.wheel-container.spicy {
+  position: relative;
+  width: 340px;
+  height: 340px;
+  margin: 0 auto 1.5rem auto;
+  filter: drop-shadow(0 0 16px #ff1744aa);
+}
+.wheel.spicy {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 10px solid #ff1744;
+  position: relative;
+  transition: transform 3.5s cubic-bezier(0.17, 0.67, 0.83, 0.67);
+  background: conic-gradient(
+    #ff1744 0deg 45deg,
+    #ff9100 45deg 90deg,
+    #ffd600 90deg 135deg,
+    #00e676 135deg 180deg,
+    #2979ff 180deg 225deg,
+    #d500f9 225deg 270deg,
+    #ff1744 270deg 315deg,
+    #ff9100 315deg 360deg
+  );
+  box-shadow: 0 0 32px #ff174488, 0 0 0 8px #fffbe7;
+  overflow: visible;
+}
+.wheel-segment.spicy {
+  position: absolute;
+  width: 50%;
+  height: 50%;
+  left: 50%;
+  top: 50%;
+  transform-origin: 0% 0%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+}
+.spicy-icon {
+  font-size: 2rem;
+  margin-bottom: 0.2rem;
+  filter: drop-shadow(0 0 4px #fffbe7);
+}
+.spicy-label {
+  font-size: 1.1rem;
+  background: rgba(255,255,255,0.85);
+  border-radius: 8px;
+  padding: 2px 10px;
+  margin-bottom: 10px;
+  color: #ff1744;
+  font-weight: bold;
+  box-shadow: 0 2px 8px #ff174422;
+}
+.spicy-center-img {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  border: 4px solid #fffbe7;
+  box-shadow: 0 0 16px #ff1744aa;
+  background: #fffbe7;
+  z-index: 2;
+}
+.wheel-pointer.spicy {
+  position: absolute;
+  left: 50%;
+  top: -38px;
+  transform: translateX(-50%);
+  font-size: 2.5rem;
+  color: #ff1744;
+  text-shadow: 0 2px 8px #fffbe7;
+  filter: drop-shadow(0 0 8px #ff1744);
+  z-index: 3;
+}
+.spin-btn.spicy {
+  margin-top: 1rem;
+  font-size: 1.3rem;
+  padding: 0.7rem 2.5rem;
+  background: linear-gradient(90deg, #ff1744, #ff9100);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 2px 12px #ff174488;
+  transition: background 0.2s;
+}
+.spin-btn.spicy:disabled {
+  background: #ffd699;
+  cursor: not-allowed;
+}
+.spin-result.spicy {
+  margin-top: 1.5rem;
+  font-size: 1.4rem;
+  color: #ff1744;
+  font-weight: bold;
+  text-shadow: 0 2px 8px #fffbe7;
+}
